@@ -1,3 +1,5 @@
+
+<template>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,3 +11,11 @@
     
 </body>
 </html>
+</template>
+
+
+<script setup>
+
+
+</script>
+

@@ -1,19 +1,17 @@
 <script setup>
+import Header from './components/Layout/Header.vue';
 import { Icon } from '@iconify/vue';
+import {  useRouter } from 'vue-router';
+const router = useRouter();
 </script>
 
 <template>
   <div class="bg-[#E8DFD8] min-h-screen">
+    <Header/>
+    <RouterView />
+    
 
-    <!-- Top Navigation -->
-    <div class="flex justify-between pt-12 px-12 md:px-40 pb-6 font-bold text-stone-900">
-      <div>BIO</div>
-      <div>PORTFOLIO</div>
-      <div>
-        <router-link to="/about" class="hover:underline">My Projects</router-link>
-      </div>
-      <div>BLOG</div>
-    </div>
+  
 
     <!-- Main Card Container -->
     <div class="max-w-7xl mx-auto p-8 bg-[#E5E0D8] border border-stone-800 my-8">
@@ -65,5 +63,6 @@ import { Icon } from '@iconify/vue';
 
   </div>
 
-  <RouterView />
+  
+  
 </template>
